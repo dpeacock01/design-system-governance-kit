@@ -1,0 +1,19 @@
+# Reviewers are requested automatically for changes to these paths.
+# Fill in at setup: replace the placeholder handles with real GitHub
+# usernames or teams, and add a line per brand for its brand steward.
+
+# Default: the design system lead reviews anything not matched below
+*                       @ds-lead
+
+# Tokens: design owner approves all token changes
+/tokens/                @design-owner
+
+# Brand-specific tokens: the brand steward approves changes to their brand
+/tokens/brands/brand-a/ @brand-a-steward @design-owner
+/tokens/brands/brand-b/ @brand-b-steward @design-owner
+
+# Components: engineering owner reviews code
+/src/components/        @engineering-owner
+
+# Governance docs: the lead approves changes to how the system is run
+/docs/                  @ds-lead
